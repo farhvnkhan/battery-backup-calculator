@@ -25,4 +25,8 @@ With a 300 W load on a 100 Ah, 12 V battery:
 
 Expect a bit less in real life. Cold weather, an old battery and long cables all eat into it, and the calculator doesn't model any of them.
 
+## Screen size
+
+The frame is 390 × 844, so it suits the iPhone 12, 13 and 14 best for now. On other screens Figma just scales the same layout to fit. I plan to rebuild it with auto layout so it adapts properly to other phone sizes.
+
 There's no code in this repo. Everything lives in the Figma file.
