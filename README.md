@@ -29,4 +29,6 @@ Expect a bit less in real life. Cold weather, an old battery and long cables all
 
 The frame is 390 × 844, so it suits the iPhone 12, 13 and 14 best for now. On other screens Figma just scales the same layout to fit. I plan to rebuild it with auto layout so it adapts properly to other phone sizes.
 
-There's no code in this repo. Everything lives in the Figma file.
+## About this project
+
+This is a practice project. I'll keep adding to it as I get better at Figma. There's no code in this repo. Everything lives in the Figma file.
